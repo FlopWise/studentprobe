@@ -11,3 +11,4 @@ weights/
 *.mp4
 *.safetensors
 *.pt
+site/dist/

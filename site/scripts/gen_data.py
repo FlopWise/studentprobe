@@ -25,11 +25,12 @@ def emit(name: str, var: str, obj, source: str, sha: str) -> None:
 
 def bibtex_from_cff(text: str) -> str:
     title = re.search(r'^title: "(.*)"$', text, re.M).group(1)
-    family = re.search(r"family-names: (.*)$", text, re.M).group(1).strip()
-    given = re.search(r"given-names: (.*)$", text, re.M).group(1).strip()
-    return (f"@misc{{{family.lower()}2026studentprobe,\n"
+    names = re.findall(r"family-names: (.*)\n\s+given-names: (.*)", text)
+    authors = " and ".join(f"{f.strip()}, {g.strip()}" for f, g in names)
+    key = names[0][0].strip().lower() + "2026studentprobe"
+    return (f"@misc{{{key},\n"
             f"  title  = {{{{{title}}}}},\n"
-            f"  author = {{{family}, {given}}},\n"
+            f"  author = {{{authors}}},\n"
             f"  year   = {{2026}},\n"
             f"  note   = {{Preprint}}\n}}")
 

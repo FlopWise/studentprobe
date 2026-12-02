@@ -5,7 +5,35 @@ type: software
 authors:
   - family-names: Li
     given-names: Runguo
-    affiliation: "University of Illinois Urbana-Champaign"
+    affiliation: "University of Illinois at Urbana-Champaign"
+    # corresponding author
+  - family-names: Liang
+    given-names: Zhixuan
+    affiliation: "Hong Kong Polytechnic University"
+  - family-names: Sheng
+    given-names: Xuhan
+    affiliation: "Institute of Science Tokyo"
+  - family-names: Yang
+    given-names: Hongye
+    affiliation: "Georgia Institute of Technology"
+  - family-names: Lu
+    given-names: Dezhen
+    affiliation: "Eberhard-Karls-Universität Tübingen"
+  - family-names: Li
+    given-names: Chuangqi
+    affiliation: "Utrecht University"
+  - family-names: Shen
+    given-names: Fei
+    affiliation: "National University of Singapore"
+  - family-names: Yang
+    given-names: Chuang
+    affiliation: "Hong Kong Polytechnic University"
+  - family-names: Hao
+    given-names: Xiaoshuai
+    affiliation: "Xiaomi Corporation"
+  - family-names: Zhang
+    given-names: Li
+    affiliation: "Hong Kong Polytechnic University"
 repository-code: "https://github.com/FlopWise/studentprobe"
 license: MIT
 # status: preprint, no arXiv identifier yet; add identifiers when the preprint is public
