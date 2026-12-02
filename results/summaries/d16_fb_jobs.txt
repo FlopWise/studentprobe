@@ -1,0 +1,4 @@
+d16_wan22_4s_t_fbcache .venv/bin/python -m gmsa.bench.generate --model wan22_4s --method fbcache --method-cfg '{"thresh":0.5247850716114044}' --prompts prompts/vbench_tune.jsonl --out runs/p2/wan22_4s/t/fbcache
+d16_wan22_4s_h_fbcache .venv/bin/python -m gmsa.bench.generate --model wan22_4s --method fbcache --method-cfg '{"thresh":0.5247850716114044}' --prompts prompts/vbench_held33.jsonl --seeds 0,1 --out runs/p2/wan22_4s/h/fbcache
+d16_hy15_4s_t_fbcache .venv/bin/python -m gmsa.bench.generate --model hy15_4s --method fbcache --method-cfg '{"thresh":0.05077848397195339}' --prompts prompts/vbench_tune.jsonl --out runs/p2/hy15_4s/t/fbcache
+d16_hy15_4s_h_fbcache .venv/bin/python -m gmsa.bench.generate --model hy15_4s --method fbcache --method-cfg '{"thresh":0.05077848397195339}' --prompts prompts/vbench_held33.jsonl --seeds 0,1 --out runs/p2/hy15_4s/h/fbcache

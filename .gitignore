@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.DS_Store
+.env
+# generated outputs and downloaded weights are never committed
+runs/
+outputs/
+weights/
+*.mp4
+*.safetensors
+*.pt

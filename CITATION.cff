@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper."
+title: "StudentProbe: What Survives Distillation in Training-Free Video Diffusion Acceleration"
+type: software
+authors:
+  - family-names: Li
+    given-names: Runguo
+    affiliation: "University of Illinois Urbana-Champaign"
+repository-code: "https://github.com/LiRunGuo/studentprobe"
+license: MIT
+# status: preprint, no arXiv identifier yet; add identifiers when the preprint is public
