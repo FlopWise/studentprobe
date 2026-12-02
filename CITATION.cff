@@ -6,6 +6,6 @@ authors:
   - family-names: Li
     given-names: Runguo
     affiliation: "University of Illinois Urbana-Champaign"
-repository-code: "https://github.com/LiRunGuo/studentprobe"
+repository-code: "https://github.com/FlopWise/studentprobe"
 license: MIT
 # status: preprint, no arXiv identifier yet; add identifiers when the preprint is public

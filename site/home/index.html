@@ -11,7 +11,7 @@
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">
 { "@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "StudentProbe",
-  "codeRepository": "https://github.com/LiRunGuo/studentprobe", "license": "https://opensource.org/license/mit",
+  "codeRepository": "https://github.com/FlopWise/studentprobe", "license": "https://opensource.org/license/mit",
   "programmingLanguage": "Python", "author": { "@type": "Person", "name": "Runguo Li" } }
 </script>
 <link rel="stylesheet" href="tokens.css">
@@ -30,7 +30,7 @@
     <nav class="nav__links" aria-label="Sections">
       <a href="#method">Method</a><a href="#start">Start</a><a href="#results">Results</a><a href="#cite">Cite</a>
     </nav>
-    <a class="btn" href="https://github.com/LiRunGuo/studentprobe" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/FlopWise/studentprobe" rel="noopener">GitHub</a>
   </div>
 </header>
 
@@ -42,7 +42,7 @@
     <p class="hero__sub">StudentProbe measures each student against its own teacher. A few minutes on the student decide which
       accelerators still pay off, and the released components it guides reach a measured end-to-end speedup.</p>
     <p class="hero__cta">
-      <a class="btn btn--acc" href="https://github.com/LiRunGuo/studentprobe" rel="noopener">Open on GitHub</a>
+      <a class="btn btn--acc" href="https://github.com/FlopWise/studentprobe" rel="noopener">Open on GitHub</a>
       <a class="btn" href="#start">Quick start</a>
     </p>
     <ul class="pillars">
@@ -63,13 +63,13 @@
     <div class="bento bento--3">
       <article class="card reveal"><h3>Same states, same noise</h3>
         <p>The student and its teacher are compared on the states the student visits, at matched noise levels.</p>
-        <a class="ev" href="https://github.com/LiRunGuo/studentprobe/blob/main/gmsa/analysis/d21_mechanism.py">gmsa/analysis/d21_mechanism.py</a></article>
+        <a class="ev" href="https://github.com/FlopWise/studentprobe/blob/main/gmsa/analysis/d21_mechanism.py">gmsa/analysis/d21_mechanism.py</a></article>
       <article class="card reveal"><h3>Time the parts</h3>
         <p>One timing run splits each video into text encoder, DiT and decoder. Amdahl's law then bounds any DiT accelerator.</p>
-        <a class="ev" href="https://github.com/LiRunGuo/studentprobe/blob/main/gmsa/analysis/latency_table.py">gmsa/analysis/latency_table.py</a></article>
+        <a class="ev" href="https://github.com/FlopWise/studentprobe/blob/main/gmsa/analysis/latency_table.py">gmsa/analysis/latency_table.py</a></article>
       <article class="card reveal"><h3>Guided baseline</h3>
         <p>Two calls, a lightweight decoder and block-wise compilation, chosen by the probe rather than by hand.</p>
-        <a class="ev" href="https://github.com/LiRunGuo/studentprobe/blob/main/gmsa/analysis/d19_recipe.py">gmsa/analysis/d19_recipe.py</a></article>
+        <a class="ev" href="https://github.com/FlopWise/studentprobe/blob/main/gmsa/analysis/d19_recipe.py">gmsa/analysis/d19_recipe.py</a></article>
     </div>
   </div>
 </section>
@@ -83,7 +83,7 @@
       <div class="term reveal">
         <span class="term__k">For you</span>
         <button type="button" class="tbtn" data-copy="cmd-start">copy</button>
-<pre id="cmd-start"><code>git clone https://github.com/LiRunGuo/studentprobe &amp;&amp; cd studentprobe
+<pre id="cmd-start"><code>git clone https://github.com/FlopWise/studentprobe &amp;&amp; cd studentprobe
 uv sync --frozen
 uv run --frozen python -m pytest -q
 uv run --frozen python scripts/make_results.py</code></pre>
@@ -91,7 +91,7 @@ uv run --frozen python scripts/make_results.py</code></pre>
       <div class="term reveal">
         <span class="term__k">For your agent</span>
         <button type="button" class="tbtn" data-copy="cmd-agent">copy</button>
-<pre id="cmd-agent"><code>Reproduce Table 4 of github.com/LiRunGuo/studentprobe. Follow docs/reproduce.md and report each number against its expected value.</code></pre>
+<pre id="cmd-agent"><code>Reproduce Table 4 of github.com/FlopWise/studentprobe. Follow docs/reproduce.md and report each number against its expected value.</code></pre>
       </div>
     </div>
   </div>
@@ -105,7 +105,7 @@ uv run --frozen python scripts/make_results.py</code></pre>
       measured speedup; the tick is the probe's prediction made from separately timed parts.</p>
     <figure class="card reveal" aria-labelledby="res-cap">
       <div class="chart" data-chart="speed" role="img" aria-label="Bars of the measured end-to-end speedup for four students, with the probe's predicted speedup as a tick"></div>
-      <figcaption class="note" id="res-cap">Source: <a class="ev" href="https://github.com/LiRunGuo/studentprobe/blob/main/results/main_table.json">results/main_table.json</a></figcaption>
+      <figcaption class="note" id="res-cap">Source: <a class="ev" href="https://github.com/FlopWise/studentprobe/blob/main/results/main_table.json">results/main_table.json</a></figcaption>
     </figure>
     <details class="disc reveal"><summary>The full table</summary><div class="tbl" data-table="main"></div></details>
   </div>
@@ -122,7 +122,7 @@ uv run --frozen python scripts/make_results.py</code></pre>
 </main>
 
 <footer class="foot"><div class="wrap">
-  <a href="https://github.com/LiRunGuo/studentprobe">GitHub</a> · MIT licence · Data from commit <code data-v="commit"></code>
+  <a href="https://github.com/FlopWise/studentprobe">GitHub</a> · MIT licence · Data from commit <code data-v="commit"></code>
 </div></footer>
 
 <script src="app.js"></script>
