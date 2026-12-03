@@ -1,8 +1,8 @@
 # StudentProbe
 
-Code and results for **StudentProbe: What Survives Distillation in Training-Free Video Diffusion Acceleration** (Runguo Li, University of Illinois Urbana-Champaign).
+Code and results for **StudentProbe: What Survives Distillation in Training-Free Video Diffusion Acceleration** (Runguo Li\*, Zhixuan Liang, Xuhan Sheng, Hongye Yang, Dezhen Lu, Chuangqi Li, Fei Shen, Chuang Yang, Xiaoshuai Hao, Li Zhang; \* corresponding author). Affiliations as in the arXiv preprint: University of Illinois at Urbana-Champaign; Hong Kong Polytechnic University; Institute of Science Tokyo; Georgia Institute of Technology; Eberhard-Karls-Universität Tübingen; Utrecht University; National University of Singapore; Xiaomi Corporation.
 
-> Draft. Not public. The README links, citation and the commands below are placeholders until the repository is verified in a clean clone.
+> Public release. The commands below were run on a copy of this repository on the authors' cluster; a run from a fresh clone is still pending.
 
 ## Contents
 
